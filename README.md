@@ -1,23 +1,27 @@
 Bingo Blitz
-A lightweight desktop BINGO game built with Python and Tkinter. Generate a random card, call numbers, and complete a line to win.
+A simple desktop bingo game made with Python and Tkinter. Call numbers, mark matching squares, and complete a line on your randomly generated card.
 Features
-Random 5x5 cards with a free center square.
-Random number calling from 1 to 75 without repeats.
-Recent call history and highlighted matching squares.
-Only called numbers can be marked.
-Automatic horizontal, vertical and diagonal win detection.
+Random 5x5 bingo cards with a free center square.
+Number calling from 1 to 75 without repeats.
+Recent call history and highlighted matching numbers.
+Only numbers that have been called can be marked.
+Automatic row, column and diagonal win detection.
 Live statistics for games played, wins and average calls to win.
-Statistics automatically saved between sessions.
+Dark and light themes with a quick toggle.
+Saved statistics and theme preferences between sessions.
 Requirements
-Python 3.10+ with Tkinter. No additional Python packages are needed.
-Run
+Python 3.10+ with Tkinter. No external Python packages are needed.
+Getting Started
 ```bash
 python main.py
 ```
 On Windows, `py main.py` also works if the Python launcher is installed.
 How to Play
-Click CALL A NUMBER, then mark the matching square on your card if present. Complete a row, column or diagonal to win. Click NEW CARD to start over.
+Click CALL A NUMBER and mark the matching square if it appears on your card. Complete a row, column or diagonal to win. Select NEW CARD to start another game.
+Themes
+Click the theme button or press T to switch between dark and light mode. Changing the theme does not reset your card, called numbers or statistics. The selected theme is remembered the next time you launch the game.
 Game Statistics
-A game is counted when its first number is called. Wins are recorded when a line is completed, and the average is calculated using winning games only. Statistics are saved locally in `~/.bingo_blitz/stats.json`.
+A game is counted once its first number is called. Wins are recorded when a line is completed. Average calls to win are calculated from winning games only.
+Statistics are saved in `~/.bingo_blitz/stats.json`, and theme preferences are stored in `~/.bingo_blitz/settings.json`.
 Feedback
-Suggestions and bug reports are welcome through GitHub issues and discussions.
+Feature requests and bug reports are welcome through GitHub issues and discussions.
