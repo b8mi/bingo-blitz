@@ -1,5 +1,5 @@
-import random
 import json
+import random
 from pathlib import Path
 from tkinter import messagebox
 import tkinter as tk
