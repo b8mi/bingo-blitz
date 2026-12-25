@@ -1,8 +1,8 @@
 import json
 import random
 from pathlib import Path
-from tkinter import messagebox
 import tkinter as tk
+from tkinter import messagebox
 
 
 SETTINGS_FILE = Path.home() / ".bingo_blitz" / "settings.json"
